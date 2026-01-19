@@ -1,0 +1,31 @@
+body{
+    background-color: #F5F4F0 ;
+    font-family: 'Open Sans', sans-serif;;
+}
+footer, #summary{
+    text-align: center;;
+}
+.subtitle{
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: orange;
+}
+img{
+    width: 100%;
+}
+.description{
+    font-size: 12px;
+    font-style: italic;
+    text-align: center;
+    color: gray;
+}
+#recomendation h4{
+    margin: 0px;
+    margin-bottom: 8px;
+}
+
+#recomendation ul{
+    margin: 0px;
+    padding-left: 20px;
+}
